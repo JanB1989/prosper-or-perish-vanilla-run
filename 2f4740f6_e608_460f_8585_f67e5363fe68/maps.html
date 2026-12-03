@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maps · Run 2f4740f6 · 1342–1837 · Prosper or Perish</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#f6f6f4;--card:#fcfcfb;--ink:#1d1d1b;--muted:#6b6b67;--line:#e2e2de;--accent:#2a78d6;--pos:#1f5fae;--neg:#b23a3a;--chip:#ebebe7}
+@media (prefers-color-scheme: dark){:root{--bg:#121418;--card:#1a1d22;--ink:#eceef0;--muted:#a0a6b0;--line:#2c3038;--accent:#6da7ec;--pos:#8fb8ec;--neg:#e67a73;--chip:#252a31}}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1320px;margin:0 auto;padding:28px 16px 48px} h1{margin:0 0 4px;font-size:28px;line-height:1.2}
+h2{margin:48px 0 4px;font-size:22px} .lead{margin:0 0 16px;color:var(--muted);font-size:14px;max-width:80ch} h3{margin:0;font-size:16px}
+.muted{color:var(--muted)} nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+nav a{padding:4px 12px;border-radius:999px;background:var(--chip);color:var(--ink);text-decoration:none;font-size:13px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px}
+.tile,.card{background:var(--card);border:1px solid var(--line);border-radius:10px}
+.tile{padding:14px 16px} .tile .label{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.tile .value{font-size:24px;font-weight:700;margin-top:2px} .tile .sub{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:16px;margin-bottom:16px}
+figure{margin:0;overflow:hidden} video{display:block;width:100%;height:auto;background:#12161c}
+figcaption{padding:10px 14px;font-size:13px;color:var(--muted)}
+.card{margin-bottom:16px;overflow:hidden} .card>header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:14px 16px 6px}
+.chart{width:100%} .caption{margin:0;padding:6px 16px 14px;font-size:13px;color:var(--muted);max-width:110ch}
+.views{display:flex;flex-wrap:wrap;gap:4px}
+.views button{font:inherit;font-size:13px;padding:3px 10px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.views button.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--muted)}
+.controls select,.controls input{font:inherit;font-size:13px;padding:3px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.table-wrap{overflow-x:auto} table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);cursor:pointer;white-space:nowrap;user-select:none}
+th.sorted{color:var(--ink)} th.sorted::after{content:" \25BE"} th.sorted.asc::after{content:" \25B4"}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.wide{min-width:240px;color:var(--muted);font-size:12px} td.pos{color:var(--pos)} td.neg{color:var(--neg)}
+.more{display:block;margin:8px 16px 0;font:inherit;font-size:13px;background:none;border:none;color:var(--accent);cursor:pointer;padding:0}
+a{color:var(--accent)} footer{margin-top:40px;font-size:12px;color:var(--muted)}
+nav a.goodslink{background:var(--accent);color:#fff}
+.bm-list{display:flex;flex-direction:column;padding:2px 8px 8px}
+.bm-row{display:grid;grid-template-columns:minmax(140px,24rem) minmax(120px,1fr) 5.5rem 6.5rem;align-items:center;gap:10px;padding:5px 8px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:13px}
+.bm-row:hover{background:var(--chip)} .bm-title{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bm-pic{display:block;width:100%;height:30px;overflow:visible} .bm-value{text-align:right;font-variant-numeric:tabular-nums}
+.bm-band{fill:#1baf7a;fill-opacity:.28;stroke:#1baf7a;stroke-opacity:.7;stroke-width:1;vector-effect:non-scaling-stroke}
+.bm-in{stroke:var(--ink);stroke-width:2;vector-effect:non-scaling-stroke} .bm-out{stroke:var(--neg);stroke-width:2.5;vector-effect:non-scaling-stroke}
+.bm-mark{stroke-width:3} .bm-axis{stroke:var(--line);stroke-width:1;vector-effect:non-scaling-stroke} .bm-tick{font-size:9px;fill:var(--muted);text-anchor:middle}
+.bm-chip{justify-self:start;padding:1px 9px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.bm-chip.ok{background:color-mix(in srgb,#1baf7a 22%,transparent);color:var(--pos)} .bm-chip.off{background:color-mix(in srgb,var(--neg) 18%,transparent);color:var(--neg)}
+.bm-chip.none{background:var(--chip);color:var(--muted)}
+.bm-notes{padding:0 16px 12px;font-size:12px;color:var(--muted)} .bm-notes li{margin:4px 0}
+@media (max-width:640px){.bm-row{grid-template-columns:1fr 5rem 5.5rem;grid-template-areas:'t v c' 'p p p';row-gap:2px}.bm-title{grid-area:t}.bm-picbox{grid-area:p}.bm-value{grid-area:v}.bm-chip{grid-area:c}}
+img.gi{width:18px;height:18px;vertical-align:-4px} td.good{white-space:nowrap} td.good img.gi{margin-right:6px}
+td.goods{white-space:nowrap} td.goods .gv{display:inline-block;margin-right:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+td.goods .gv img.gi{margin-right:3px}
+.glegend{display:flex;flex-wrap:wrap;gap:6px 18px;padding:0 16px 14px;font-size:12px;color:var(--muted)}
+.glegend.full{flex-direction:column} .glegend .grp{display:flex;align-items:flex-start;gap:4px 8px}
+.glegend .name{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-weight:600;line-height:20px}
+.glegend.full .name{flex:0 0 200px} .glegend .icons{display:flex;flex-wrap:wrap;gap:2px 3px}
+@media (max-width:600px){.glegend .grp{flex-direction:column} .glegend.full .name{flex-basis:auto}}
+.glegend .sw{display:inline-block;width:10px;height:10px;border-radius:2px}
+.glegend .txt{padding:0 4px;border:1px solid var(--line);border-radius:4px}
+</style></head><body><main>
+<p><a href="index.html">← Run report</a></p>
+<h1>Maps</h1><div class=muted>Run 2f4740f6 · 1342–1837 · one frame per save</div>
+<div class=grid style="margin-top:20px"><figure class=card><video controls loop muted playsinline preload=metadata poster='maps/political.png'><source src='maps/political.mp4' type='video/mp4'></video><figcaption><b>Political map</b> · Owner of every location in its game colour; subjects in shades of their overlord&#x27;s colour · <a href='maps/political.mp4' download>MP4</a></figcaption></figure><figure class=card><video controls loop muted playsinline preload=metadata poster='maps/population.png'><source src='maps/population.mp4' type='video/mp4'></video><figcaption><b>Population</b> · People per location (log scale) · <a href='maps/population.mp4' download>MP4</a></figcaption></figure><figure class=card><video controls loop muted playsinline preload=metadata poster='maps/population_change.png'><source src='maps/population_change.mp4' type='video/mp4'></video><figcaption><b>Population change</b> · Change against the first save of the run · <a href='maps/population_change.mp4' download>MP4</a></figcaption></figure><figure class=card><video controls loop muted playsinline preload=metadata poster='maps/unemployment.png'><source src='maps/unemployment.mp4' type='video/mp4'></video><figcaption><b>Unemployment</b> · Subsistence peasants as a share of the population · <a href='maps/unemployment.mp4' download>MP4</a></figcaption></figure><figure class=card><video controls loop muted playsinline preload=metadata poster='maps/development.png'><source src='maps/development.mp4' type='video/mp4'></video><figcaption><b>Development</b> · Development of every location · <a href='maps/development.mp4' download>MP4</a></figcaption></figure><figure class=card><video controls loop muted playsinline preload=metadata poster='maps/institutions.png'><source src='maps/institutions.mp4' type='video/mp4'></video><figcaption><b>Institutions</b> · Institutions present in every location (spread at 100 %) · <a href='maps/institutions.mp4' download>MP4</a></figcaption></figure><figure class=card><video controls loop muted playsinline preload=metadata poster='maps/research.png'><source src='maps/research.mp4' type='video/mp4'></video><figcaption><b>Research points</b> · Research cost of every advance the owner holds, summed · <a href='maps/research.mp4' download>MP4</a></figcaption></figure><figure class=card><video controls loop muted playsinline preload=metadata poster='maps/buildings.png'><source src='maps/buildings.mp4' type='video/mp4'></video><figcaption><b>Building levels</b> · Sum of building levels per location (log scale) · <a href='maps/buildings.mp4' download>MP4</a></figcaption></figure><figure class=card><video controls loop muted playsinline preload=metadata poster='maps/investment.png'><source src='maps/investment.mp4' type='video/mp4'></video><figcaption><b>Building investment</b> · Gold the buildings of a location cost to build (log scale) · <a href='maps/investment.mp4' download>MP4</a></figcaption></figure><figure class=card><video controls loop muted playsinline preload=metadata poster='maps/investment_change.png'><source src='maps/investment_change.mp4' type='video/mp4'></video><figcaption><b>Building investment change</b> · Gold built or lost per location since the first save (log scale both ways) · <a href='maps/investment_change.mp4' download>MP4</a></figcaption></figure></div>
+</main></body></html>

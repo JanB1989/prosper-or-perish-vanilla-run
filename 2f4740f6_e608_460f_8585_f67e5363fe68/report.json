@@ -1,0 +1,3041 @@
+{
+  "playthrough_id": "2f4740f6_e608_460f_8585_f67e5363fe68",
+  "name": "Run 2f4740f6",
+  "years": [
+    1342,
+    1837
+  ],
+  "saves": 100,
+  "maps": [
+    {
+      "key": "political",
+      "title": "Political map",
+      "subtitle": "Owner of every location in its game colour; subjects in shades of their overlord's colour",
+      "video": "maps/political.mp4",
+      "poster": "maps/political.png",
+      "bytes": "1070659"
+    },
+    {
+      "key": "population",
+      "title": "Population",
+      "subtitle": "People per location (log scale)",
+      "video": "maps/population.mp4",
+      "poster": "maps/population.png",
+      "bytes": "1168522"
+    },
+    {
+      "key": "population_change",
+      "title": "Population change",
+      "subtitle": "Change against the first save of the run",
+      "video": "maps/population_change.mp4",
+      "poster": "maps/population_change.png",
+      "bytes": "1811261"
+    },
+    {
+      "key": "unemployment",
+      "title": "Unemployment",
+      "subtitle": "Subsistence peasants as a share of the population",
+      "video": "maps/unemployment.mp4",
+      "poster": "maps/unemployment.png",
+      "bytes": "2253049"
+    },
+    {
+      "key": "development",
+      "title": "Development",
+      "subtitle": "Development of every location",
+      "video": "maps/development.mp4",
+      "poster": "maps/development.png",
+      "bytes": "880914"
+    },
+    {
+      "key": "institutions",
+      "title": "Institutions",
+      "subtitle": "Institutions present in every location (spread at 100 %)",
+      "video": "maps/institutions.mp4",
+      "poster": "maps/institutions.png",
+      "bytes": "1109277"
+    },
+    {
+      "key": "research",
+      "title": "Research points",
+      "subtitle": "Research cost of every advance the owner holds, summed",
+      "video": "maps/research.mp4",
+      "poster": "maps/research.png",
+      "bytes": "983291"
+    },
+    {
+      "key": "buildings",
+      "title": "Building levels",
+      "subtitle": "Sum of building levels per location (log scale)",
+      "video": "maps/buildings.mp4",
+      "poster": "maps/buildings.png",
+      "bytes": "1285148"
+    },
+    {
+      "key": "investment",
+      "title": "Building investment",
+      "subtitle": "Gold the buildings of a location cost to build (log scale)",
+      "video": "maps/investment.mp4",
+      "poster": "maps/investment.png",
+      "bytes": "1245191"
+    },
+    {
+      "key": "investment_change",
+      "title": "Building investment change",
+      "subtitle": "Gold built or lost per location since the first save (log scale both ways)",
+      "video": "maps/investment_change.mp4",
+      "poster": "maps/investment_change.png",
+      "bytes": "1427451"
+    },
+    {
+      "key": "trade_regions",
+      "title": "Trade between world regions",
+      "subtitle": "World regions coloured by exports \u2212 imports as a share of their trade with other regions (blue: exporter, red: importer); the 18 largest flows as arrows (width = value per month at base prices, colour = main goods group); labels: imports and exports in gold per month",
+      "video": "maps/trade_regions.mp4",
+      "poster": "maps/trade_regions.png",
+      "bytes": "1714791"
+    },
+    {
+      "key": "trade_routes",
+      "title": "Largest trade routes",
+      "subtitle": "The 40 largest routes between markets: width = value moved per month (base prices), arrow = importer, colour = main goods group, dot = market (size: trade)",
+      "video": "maps/trade_routes.mp4",
+      "poster": "maps/trade_routes.png",
+      "bytes": "1247845"
+    },
+    {
+      "key": "trade_balance",
+      "title": "Market trade balance",
+      "subtitle": "Exports minus imports of each market, as a share of its production plus imports (blue: net exporter, red: net importer)",
+      "video": "maps/trade_balance.mp4",
+      "poster": "maps/trade_balance.png",
+      "bytes": "2983619"
+    },
+    {
+      "key": "industry_promotions",
+      "title": "Industry promotions",
+      "subtitle": "The industry each location's owner promotes in its area (dark: none, light grey: several)",
+      "video": "maps/industry_promotions.mp4",
+      "poster": "maps/industry_promotions.png",
+      "bytes": "649830"
+    },
+    {
+      "key": "unfilled_jobs",
+      "title": "Unfilled building jobs",
+      "subtitle": "The share of each location's building jobs nobody fills (brighter = more); green where idle people of the job's class live there, orange where nobody of the class is idle; grey: every job filled; plain land: no building jobs. A share rather than people, so a small town's half-empty workshop shows like a large one's and the map does not repeat the population map",
+      "video": "maps/unfilled_jobs.mp4",
+      "poster": "maps/unfilled_jobs.png",
+      "bytes": "1474994"
+    }
+  ],
+  "charts": [
+    {
+      "key": "world_population",
+      "section": "overview",
+      "title": "World population against its target band"
+    },
+    {
+      "key": "world_literacy",
+      "section": "overview",
+      "title": "World literacy against its target band"
+    },
+    {
+      "key": "economy",
+      "section": "overview",
+      "title": "World economy against game start"
+    },
+    {
+      "key": "plague",
+      "section": "overview",
+      "title": "After the Black Death"
+    },
+    {
+      "key": "population_by_type",
+      "section": "population",
+      "title": "World population by pop type"
+    },
+    {
+      "key": "population_by_region",
+      "section": "population",
+      "title": "Population by world region"
+    },
+    {
+      "key": "unemployment",
+      "section": "population",
+      "title": "Unemployment"
+    },
+    {
+      "key": "institutions",
+      "section": "institutions",
+      "title": "Institutions"
+    },
+    {
+      "key": "world_trade",
+      "section": "trade",
+      "title": "World trade"
+    },
+    {
+      "key": "burgher_trade",
+      "section": "trade",
+      "title": "Country trade and burgher trade"
+    },
+    {
+      "key": "trade_heatmap",
+      "section": "trade",
+      "title": "What was traded and what was not"
+    },
+    {
+      "key": "region_trade",
+      "section": "trade",
+      "title": "Trade between world regions"
+    },
+    {
+      "key": "price_heatmap",
+      "section": "prices",
+      "title": "Prices of every good"
+    },
+    {
+      "key": "price_index",
+      "section": "prices",
+      "title": "Prices, use and production by goods group"
+    },
+    {
+      "key": "buildings_by_category",
+      "section": "buildings",
+      "title": "Building levels by category"
+    },
+    {
+      "key": "investment_by_category",
+      "section": "buildings",
+      "title": "Building investment"
+    },
+    {
+      "key": "investment_per_capita",
+      "section": "buildings",
+      "title": "Building investment per capita"
+    },
+    {
+      "key": "improvements",
+      "section": "buildings",
+      "title": "Land improvements: built and possible"
+    },
+    {
+      "key": "town_rights",
+      "section": "towns",
+      "title": "Town rights held"
+    },
+    {
+      "key": "town_rights_heatmap",
+      "section": "towns",
+      "title": "Town rights by type"
+    },
+    {
+      "key": "town_right_changes",
+      "section": "towns",
+      "title": "Town rights granted, upgraded, swapped and removed"
+    },
+    {
+      "key": "town_right_fit",
+      "section": "towns",
+      "title": "Do specialization rights fit their towns?"
+    },
+    {
+      "key": "industry_promotions",
+      "section": "towns",
+      "title": "Industry promotions"
+    },
+    {
+      "key": "industry_promotion_fit",
+      "section": "towns",
+      "title": "Are industries promoted where they are made?"
+    },
+    {
+      "key": "countries_population",
+      "section": "countries",
+      "title": "Largest countries by population"
+    },
+    {
+      "key": "countries_income",
+      "section": "countries",
+      "title": "Largest countries by income"
+    },
+    {
+      "key": "seconds_per_year",
+      "section": "speed",
+      "title": "Game speed on the PC that ran it"
+    },
+    {
+      "key": "jobs_unfilled",
+      "section": "jobs",
+      "title": "Unfilled building jobs over the run"
+    },
+    {
+      "key": "jobs_why",
+      "section": "jobs",
+      "title": "Is anyone there to take them?"
+    },
+    {
+      "key": "jobs_regions",
+      "section": "jobs",
+      "title": "Where: world regions every save"
+    }
+  ],
+  "tables": [
+    {
+      "key": "regions",
+      "section": "trade",
+      "title": "World regions: trade in and out"
+    },
+    {
+      "key": "region_pairs",
+      "section": "trade",
+      "title": "Flows between world regions"
+    },
+    {
+      "key": "markets",
+      "section": "trade",
+      "title": "Markets"
+    },
+    {
+      "key": "goods",
+      "section": "trade",
+      "title": "Goods"
+    },
+    {
+      "key": "routes",
+      "section": "trade",
+      "title": "Largest trade routes"
+    },
+    {
+      "key": "town_rights",
+      "section": "towns",
+      "title": "Town rights"
+    },
+    {
+      "key": "industry_promotions",
+      "section": "towns",
+      "title": "Industry promotions"
+    },
+    {
+      "key": "countries",
+      "section": "countries",
+      "title": "Largest countries"
+    },
+    {
+      "key": "jobs_types",
+      "section": "jobs",
+      "title": "Building types by unfilled jobs"
+    },
+    {
+      "key": "great_powers",
+      "section": "powers",
+      "title": "Great powers"
+    },
+    {
+      "key": "large_countries",
+      "section": "powers",
+      "title": "The 40 largest countries"
+    }
+  ],
+  "goods_page": true,
+  "food_page": true,
+  "budget_page": true,
+  "knowledge_page": true,
+  "society_page": true,
+  "disease_page": true,
+  "benchmarks": [
+    {
+      "id": "world_population",
+      "title": "World population",
+      "unit": "million people",
+      "note": "Published world estimates, widened a little. The game starts near 400 M in 1337 (the start setup), inside the band.",
+      "sources": [
+        "Klein Goldewijk et al., HYDE 3.2/3.3 (anthropogenic land-use and population database)",
+        "McEvedy & Jones, Atlas of World Population History (1978)",
+        "Maddison, The World Economy: Historical Statistics (2003) / Maddison Project",
+        "Biraben, Essai sur l'evolution du nombre des hommes, Population 34 (1979)",
+        "Durand, Historical estimates of world population, Population and Development Review 3 (1977)",
+        "US Census Bureau, Historical estimates of world population (summary table of the above)"
+      ],
+      "status": "mixed",
+      "value": 1244.0403800400002,
+      "worst": -0.03213854642601206,
+      "outside": [
+        [
+          1352.25,
+          1367.25,
+          "below"
+        ],
+        [
+          1687.25,
+          1722.25,
+          "above"
+        ]
+      ],
+      "band": "1337: 350.0 M-480.0 M \u00b7 1400: 320.0 M-440.0 M \u00b7 1500: 400.0 M-540.0 M \u00b7 1600: 480.0 M-600.0 M \u00b7 1700: 580.0 M-700.0 M \u00b7 1800: 850.0 M-1050.0 M \u00b7 1837: 1030.0 M-1280.0 M",
+      "last_year": 1832.25,
+      "band_now": [
+        1006.8918918918919,
+        1250.472972972973
+      ],
+      "track": [
+        [
+          1342.25,
+          393.629755070016,
+          347.5,
+          476.6666666666667
+        ],
+        [
+          1347.25,
+          393.2283945100149,
+          345.1190476190476,
+          473.4920634920635
+        ],
+        [
+          1352.25,
+          332.1661278200145,
+          342.73809523809524,
+          470.3174603174603
+        ],
+        [
+          1357.25,
+          329.4185590200037,
+          340.35714285714283,
+          467.14285714285717
+        ],
+        [
+          1362.25,
+          329.9369684800168,
+          337.9761904761905,
+          463.968253968254
+        ],
+        [
+          1367.25,
+          333.3150629700161,
+          335.5952380952381,
+          460.7936507936508
+        ],
+        [
+          1372.25,
+          334.7077927500024,
+          333.2142857142857,
+          457.6190476190476
+        ],
+        [
+          1377.25,
+          337.34241371001514,
+          330.8333333333333,
+          454.44444444444446
+        ],
+        [
+          1382.25,
+          342.03150140001674,
+          328.45238095238096,
+          451.26984126984127
+        ],
+        [
+          1387.25,
+          344.2241821700015,
+          326.07142857142856,
+          448.0952380952381
+        ],
+        [
+          1392.25,
+          347.93242913001836,
+          323.6904761904762,
+          444.92063492063494
+        ],
+        [
+          1397.25,
+          349.6574642000153,
+          321.3095238095238,
+          441.74603174603175
+        ],
+        [
+          1402.25,
+          347.1111749400008,
+          321.8,
+          442.25
+        ],
+        [
+          1407.25,
+          350.1890947900134,
+          325.8,
+          447.25
+        ],
+        [
+          1412.25,
+          355.9899570800146,
+          329.8,
+          452.25
+        ],
+        [
+          1417.25,
+          360.41564730999966,
+          333.8,
+          457.25
+        ],
+        [
+          1422.25,
+          356.6570246200176,
+          337.8,
+          462.25
+        ],
+        [
+          1427.25,
+          362.12398689001645,
+          341.8,
+          467.25
+        ],
+        [
+          1432.25,
+          367.47653693001183,
+          345.8,
+          472.25
+        ],
+        [
+          1437.25,
+          371.4689955400141,
+          349.8,
+          477.25
+        ],
+        [
+          1442.25,
+          377.3425905100171,
+          353.8,
+          482.25
+        ],
+        [
+          1447.25,
+          384.84200849001905,
+          357.8,
+          487.25
+        ],
+        [
+          1452.25,
+          385.9496317800133,
+          361.8,
+          492.25
+        ],
+        [
+          1457.25,
+          392.9881687300165,
+          365.8,
+          497.25
+        ],
+        [
+          1462.25,
+          400.4505756500183,
+          369.8,
+          502.25
+        ],
+        [
+          1467.25,
+          405.5682916500177,
+          373.8,
+          507.25
+        ],
+        [
+          1472.25,
+          414.4653112300166,
+          377.8,
+          512.25
+        ],
+        [
+          1477.25,
+          423.15035367001406,
+          381.8,
+          517.25
+        ],
+        [
+          1482.25,
+          430.3393487900161,
+          385.8,
+          522.25
+        ],
+        [
+          1487.25,
+          436.69724911001646,
+          389.8,
+          527.25
+        ],
+        [
+          1492.25,
+          443.80366763001575,
+          393.8,
+          532.25
+        ],
+        [
+          1497.25,
+          452.5773717500152,
+          397.8,
+          537.25
+        ],
+        [
+          1502.25,
+          461.2602728000138,
+          401.8,
+          541.35
+        ],
+        [
+          1507.25,
+          466.4095401700157,
+          405.8,
+          544.35
+        ],
+        [
+          1512.25,
+          458.1670986200021,
+          409.8,
+          547.35
+        ],
+        [
+          1517.25,
+          446.9474478200125,
+          413.8,
+          550.35
+        ],
+        [
+          1522.25,
+          449.8340567400145,
+          417.8,
+          553.35
+        ],
+        [
+          1527.25,
+          459.506058160002,
+          421.8,
+          556.35
+        ],
+        [
+          1532.25,
+          466.08551564001453,
+          425.8,
+          559.35
+        ],
+        [
+          1537.25,
+          469.30922968000465,
+          429.8,
+          562.35
+        ],
+        [
+          1542.25,
+          456.14355186000165,
+          433.8,
+          565.35
+        ],
+        [
+          1547.25,
+          462.05657423999475,
+          437.8,
+          568.35
+        ],
+        [
+          1552.25,
+          468.2974845300025,
+          441.8,
+          571.35
+        ],
+        [
+          1557.25,
+          474.5996290500021,
+          445.8,
+          574.35
+        ],
+        [
+          1562.25,
+          480.6307332699991,
+          449.8,
+          577.35
+        ],
+        [
+          1567.25,
+          486.2070941200042,
+          453.8,
+          580.35
+        ],
+        [
+          1572.25,
+          489.4502439200026,
+          457.8,
+          583.35
+        ],
+        [
+          1577.25,
+          496.1831095400011,
+          461.8,
+          586.35
+        ],
+        [
+          1582.25,
+          504.98507696000115,
+          465.8,
+          589.35
+        ],
+        [
+          1587.25,
+          511.0188855399993,
+          469.8,
+          592.35
+        ],
+        [
+          1592.25,
+          523.2564050600001,
+          473.8,
+          595.35
+        ],
+        [
+          1597.25,
+          526.4469978600004,
+          477.8,
+          598.35
+        ],
+        [
+          1602.25,
+          534.8941388100053,
+          482.25,
+          602.25
+        ],
+        [
+          1607.25,
+          545.0732682799996,
+          487.25,
+          607.25
+        ],
+        [
+          1612.25,
+          547.8468396000039,
+          492.25,
+          612.25
+        ],
+        [
+          1617.25,
+          556.2251403500067,
+          497.25,
+          617.25
+        ],
+        [
+          1622.25,
+          566.6256322899981,
+          502.25,
+          622.25
+        ],
+        [
+          1627.25,
+          573.5868604200017,
+          507.25,
+          627.25
+        ],
+        [
+          1632.25,
+          576.6392709400081,
+          512.25,
+          632.25
+        ],
+        [
+          1637.25,
+          588.9477862,
+          517.25,
+          637.25
+        ],
+        [
+          1642.25,
+          584.8951450600077,
+          522.25,
+          642.25
+        ],
+        [
+          1647.25,
+          597.1773539200041,
+          527.25,
+          647.25
+        ],
+        [
+          1652.25,
+          609.2204488600016,
+          532.25,
+          652.25
+        ],
+        [
+          1657.25,
+          620.910243530009,
+          537.25,
+          657.25
+        ],
+        [
+          1662.25,
+          633.3319375200048,
+          542.25,
+          662.25
+        ],
+        [
+          1667.25,
+          643.4459186600033,
+          547.25,
+          667.25
+        ],
+        [
+          1672.25,
+          657.3562402400087,
+          552.25,
+          672.25
+        ],
+        [
+          1677.25,
+          670.035018780004,
+          557.25,
+          677.25
+        ],
+        [
+          1682.25,
+          672.8334426600014,
+          562.25,
+          682.25
+        ],
+        [
+          1687.25,
+          688.7898534600027,
+          567.25,
+          687.25
+        ],
+        [
+          1692.25,
+          699.5540695800092,
+          572.25,
+          692.25
+        ],
+        [
+          1697.25,
+          712.101374590003,
+          577.25,
+          697.25
+        ],
+        [
+          1702.25,
+          727.431065250005,
+          586.075,
+          707.875
+        ],
+        [
+          1707.25,
+          740.8622175000062,
+          599.575,
+          725.375
+        ],
+        [
+          1712.25,
+          748.6701777700047,
+          613.075,
+          742.875
+        ],
+        [
+          1717.25,
+          768.8568473500058,
+          626.575,
+          760.375
+        ],
+        [
+          1722.25,
+          780.2319481500001,
+          640.075,
+          777.875
+        ],
+        [
+          1727.25,
+          707.3492871800038,
+          653.575,
+          795.375
+        ],
+        [
+          1732.25,
+          722.5830848300025,
+          667.075,
+          812.875
+        ],
+        [
+          1737.25,
+          741.2138683899997,
+          680.575,
+          830.375
+        ],
+        [
+          1742.25,
+          758.7033523600016,
+          694.075,
+          847.875
+        ],
+        [
+          1747.25,
+          786.2865303500034,
+          707.575,
+          865.375
+        ],
+        [
+          1752.25,
+          804.8862951700052,
+          721.075,
+          882.875
+        ],
+        [
+          1757.25,
+          827.7672847900027,
+          734.575,
+          900.375
+        ],
+        [
+          1762.25,
+          856.883208509996,
+          748.075,
+          917.875
+        ],
+        [
+          1767.25,
+          886.9538612099983,
+          761.575,
+          935.375
+        ],
+        [
+          1772.25,
+          909.1382208800028,
+          775.075,
+          952.875
+        ],
+        [
+          1777.25,
+          941.0231907999988,
+          788.575,
+          970.375
+        ],
+        [
+          1782.25,
+          953.4112742899969,
+          802.075,
+          987.875
+        ],
+        [
+          1787.25,
+          982.1743430200027,
+          815.575,
+          1005.375
+        ],
+        [
+          1792.25,
+          1009.0948428700046,
+          829.075,
+          1022.875
+        ],
+        [
+          1797.25,
+          1039.4946586600029,
+          842.575,
+          1040.375
+        ],
+        [
+          1802.25,
+          1063.5331521800047,
+          860.9459459459459,
+          1063.9864864864865
+        ],
+        [
+          1807.25,
+          1090.1037064100012,
+          885.2702702702703,
+          1095.0675675675675
+        ],
+        [
+          1812.25,
+          1123.0221982700084,
+          909.5945945945946,
+          1126.1486486486488
+        ],
+        [
+          1817.25,
+          1144.9522820199998,
+          933.918918918919,
+          1157.2297297297298
+        ],
+        [
+          1822.25,
+          1181.2861267999986,
+          958.2432432432432,
+          1188.3108108108108
+        ],
+        [
+          1827.25,
+          1214.7682064999944,
+          982.5675675675676,
+          1219.3918918918919
+        ],
+        [
+          1832.25,
+          1244.0403800400002,
+          1006.8918918918919,
+          1250.472972972973
+        ]
+      ],
+      "summary": "below 1352-1367, above 1687-1722; at most 3 % below the band (1357)",
+      "display_value": "1244.0 M"
+    },
+    {
+      "id": "world_literacy",
+      "title": "World literacy, all people",
+      "unit": "share of people",
+      "note": "Game literacy is each pop's literacy (the share of the pop that can read), weighted by pop size, so it reads as the share of all people who can read. Generous band: world-wide reconstructions are thin before 1800.",
+      "sources": [
+        "Our World in Data, Literate and illiterate world population (van Zanden et al. 2014, OECD How Was Life?; world 12 % in 1820)",
+        "Buringh & van Zanden, Charting the rise of the West, Journal of Economic History 69 (2009) (book production and literacy, Europe)",
+        "Allen, Progress and poverty in early modern Europe, Economic History Review 56 (2003) (literacy of European cities)",
+        "UNESCO, Progress of literacy in various countries (1953) (19th-century reconstructions)"
+      ],
+      "status": "above",
+      "value": 0.4808,
+      "worst": 1.690298676748582,
+      "outside": [
+        [
+          1342.25,
+          1832.25,
+          "above"
+        ]
+      ],
+      "band": "1337: 1.0 %-8.0 % \u00b7 1500: 2.0 %-10.0 % \u00b7 1600: 3.0 %-11.0 % \u00b7 1700: 5.0 %-14.0 % \u00b7 1800: 7.0 %-17.0 % \u00b7 1837: 8.0 %-18.0 %",
+      "last_year": 1832.25,
+      "band_now": [
+        0.07871621621621622,
+        0.17871621621621622
+      ],
+      "track": [
+        [
+          1342.25,
+          0.09756000000000001,
+          0.010322085889570553,
+          0.0806441717791411
+        ],
+        [
+          1347.25,
+          0.09892,
+          0.010628834355828221,
+          0.08125766871165645
+        ],
+        [
+          1352.25,
+          0.09792,
+          0.01093558282208589,
+          0.08187116564417178
+        ],
+        [
+          1357.25,
+          0.0984,
+          0.011242331288343559,
+          0.08248466257668711
+        ],
+        [
+          1362.25,
+          0.09987,
+          0.011549079754601227,
+          0.08309815950920246
+        ],
+        [
+          1367.25,
+          0.10339999999999999,
+          0.011855828220858896,
+          0.0837116564417178
+        ],
+        [
+          1372.25,
+          0.1063,
+          0.012162576687116565,
+          0.08432515337423313
+        ],
+        [
+          1377.25,
+          0.10890000000000001,
+          0.012469325153374233,
+          0.08493865030674846
+        ],
+        [
+          1382.25,
+          0.11259999999999999,
+          0.012776073619631902,
+          0.08555214723926381
+        ],
+        [
+          1387.25,
+          0.1167,
+          0.01308282208588957,
+          0.08616564417177915
+        ],
+        [
+          1392.25,
+          0.12050000000000001,
+          0.01338957055214724,
+          0.08677914110429448
+        ],
+        [
+          1397.25,
+          0.1235,
+          0.013696319018404908,
+          0.08739263803680981
+        ],
+        [
+          1402.25,
+          0.1264,
+          0.014003067484662578,
+          0.08800613496932516
+        ],
+        [
+          1407.25,
+          0.1292,
+          0.014309815950920245,
+          0.0886196319018405
+        ],
+        [
+          1412.25,
+          0.1318,
+          0.014616564417177914,
+          0.08923312883435583
+        ],
+        [
+          1417.25,
+          0.1343,
+          0.014923312883435583,
+          0.08984662576687116
+        ],
+        [
+          1422.25,
+          0.1367,
+          0.015230061349693251,
+          0.09046012269938651
+        ],
+        [
+          1427.25,
+          0.1393,
+          0.01553680981595092,
+          0.09107361963190184
+        ],
+        [
+          1432.25,
+          0.14150000000000001,
+          0.01584355828220859,
+          0.09168711656441718
+        ],
+        [
+          1437.25,
+          0.1436,
+          0.016150306748466257,
+          0.09230061349693253
+        ],
+        [
+          1442.25,
+          0.1459,
+          0.016457055214723928,
+          0.09291411042944786
+        ],
+        [
+          1447.25,
+          0.1489,
+          0.016763803680981595,
+          0.0935276073619632
+        ],
+        [
+          1452.25,
+          0.1503,
+          0.017070552147239265,
+          0.09414110429447853
+        ],
+        [
+          1457.25,
+          0.1523,
+          0.017377300613496932,
+          0.09475460122699386
+        ],
+        [
+          1462.25,
+          0.1545,
+          0.017684049079754603,
+          0.09536809815950921
+        ],
+        [
+          1467.25,
+          0.15689999999999998,
+          0.017990797546012273,
+          0.09598159509202454
+        ],
+        [
+          1472.25,
+          0.1592,
+          0.01829754601226994,
+          0.09659509202453988
+        ],
+        [
+          1477.25,
+          0.16140000000000002,
+          0.018604294478527607,
+          0.09720858895705523
+        ],
+        [
+          1482.25,
+          0.1636,
+          0.018911042944785274,
+          0.09782208588957056
+        ],
+        [
+          1487.25,
+          0.16579999999999998,
+          0.019217791411042948,
+          0.09843558282208589
+        ],
+        [
+          1492.25,
+          0.1677,
+          0.019524539877300615,
+          0.09904907975460123
+        ],
+        [
+          1497.25,
+          0.17,
+          0.01983128834355828,
+          0.09966257668711657
+        ],
+        [
+          1502.25,
+          0.1724,
+          0.020225,
+          0.10022500000000001
+        ],
+        [
+          1507.25,
+          0.1745,
+          0.020725,
+          0.10072500000000001
+        ],
+        [
+          1512.25,
+          0.1757,
+          0.021225,
+          0.10122500000000001
+        ],
+        [
+          1517.25,
+          0.17800000000000002,
+          0.021725,
+          0.10172500000000001
+        ],
+        [
+          1522.25,
+          0.18030000000000002,
+          0.022225,
+          0.10222500000000001
+        ],
+        [
+          1527.25,
+          0.183,
+          0.022725000000000002,
+          0.10272500000000001
+        ],
+        [
+          1532.25,
+          0.1857,
+          0.023225,
+          0.103225
+        ],
+        [
+          1537.25,
+          0.1892,
+          0.023725,
+          0.103725
+        ],
+        [
+          1542.25,
+          0.1959,
+          0.024225,
+          0.104225
+        ],
+        [
+          1547.25,
+          0.20309999999999997,
+          0.024725,
+          0.104725
+        ],
+        [
+          1552.25,
+          0.2086,
+          0.025224999999999997,
+          0.105225
+        ],
+        [
+          1557.25,
+          0.2134,
+          0.025724999999999998,
+          0.105725
+        ],
+        [
+          1562.25,
+          0.2175,
+          0.026225,
+          0.106225
+        ],
+        [
+          1567.25,
+          0.22089999999999999,
+          0.026725,
+          0.106725
+        ],
+        [
+          1572.25,
+          0.22440000000000002,
+          0.027225,
+          0.107225
+        ],
+        [
+          1577.25,
+          0.2284,
+          0.027725,
+          0.107725
+        ],
+        [
+          1582.25,
+          0.2327,
+          0.028225,
+          0.108225
+        ],
+        [
+          1587.25,
+          0.2359,
+          0.028725,
+          0.108725
+        ],
+        [
+          1592.25,
+          0.23850000000000002,
+          0.029225,
+          0.109225
+        ],
+        [
+          1597.25,
+          0.2421,
+          0.029725,
+          0.109725
+        ],
+        [
+          1602.25,
+          0.2441,
+          0.030449999999999998,
+          0.110675
+        ],
+        [
+          1607.25,
+          0.24719999999999998,
+          0.03145,
+          0.112175
+        ],
+        [
+          1612.25,
+          0.2491,
+          0.03245,
+          0.113675
+        ],
+        [
+          1617.25,
+          0.251,
+          0.03345,
+          0.115175
+        ],
+        [
+          1622.25,
+          0.2531,
+          0.03445,
+          0.116675
+        ],
+        [
+          1627.25,
+          0.2553,
+          0.03545,
+          0.118175
+        ],
+        [
+          1632.25,
+          0.2569,
+          0.03645,
+          0.119675
+        ],
+        [
+          1637.25,
+          0.25980000000000003,
+          0.03745,
+          0.121175
+        ],
+        [
+          1642.25,
+          0.2638,
+          0.03845,
+          0.122675
+        ],
+        [
+          1647.25,
+          0.26739999999999997,
+          0.03945,
+          0.12417500000000001
+        ],
+        [
+          1652.25,
+          0.271,
+          0.04045,
+          0.125675
+        ],
+        [
+          1657.25,
+          0.27390000000000003,
+          0.04145,
+          0.127175
+        ],
+        [
+          1662.25,
+          0.2771,
+          0.04245,
+          0.128675
+        ],
+        [
+          1667.25,
+          0.2807,
+          0.04345,
+          0.130175
+        ],
+        [
+          1672.25,
+          0.28309999999999996,
+          0.04445,
+          0.13167500000000001
+        ],
+        [
+          1677.25,
+          0.2848,
+          0.045450000000000004,
+          0.13317500000000002
+        ],
+        [
+          1682.25,
+          0.2868,
+          0.046450000000000005,
+          0.13467500000000002
+        ],
+        [
+          1687.25,
+          0.2899,
+          0.047450000000000006,
+          0.13617500000000002
+        ],
+        [
+          1692.25,
+          0.2943,
+          0.04845000000000001,
+          0.13767500000000002
+        ],
+        [
+          1697.25,
+          0.2993,
+          0.04945000000000001,
+          0.13917500000000002
+        ],
+        [
+          1702.25,
+          0.3074,
+          0.05045,
+          0.14067500000000002
+        ],
+        [
+          1707.25,
+          0.3145,
+          0.05145,
+          0.14217500000000002
+        ],
+        [
+          1712.25,
+          0.3204,
+          0.052450000000000004,
+          0.14367500000000002
+        ],
+        [
+          1717.25,
+          0.3262,
+          0.053450000000000004,
+          0.145175
+        ],
+        [
+          1722.25,
+          0.3319,
+          0.054450000000000005,
+          0.146675
+        ],
+        [
+          1727.25,
+          0.33770000000000006,
+          0.055450000000000006,
+          0.148175
+        ],
+        [
+          1732.25,
+          0.34380000000000005,
+          0.05645000000000001,
+          0.149675
+        ],
+        [
+          1737.25,
+          0.35100000000000003,
+          0.05745,
+          0.151175
+        ],
+        [
+          1742.25,
+          0.35719999999999996,
+          0.05845,
+          0.152675
+        ],
+        [
+          1747.25,
+          0.364,
+          0.05945,
+          0.154175
+        ],
+        [
+          1752.25,
+          0.3711,
+          0.060450000000000004,
+          0.155675
+        ],
+        [
+          1757.25,
+          0.37939999999999996,
+          0.061450000000000005,
+          0.157175
+        ],
+        [
+          1762.25,
+          0.3946,
+          0.062450000000000006,
+          0.158675
+        ],
+        [
+          1767.25,
+          0.40740000000000004,
+          0.06345,
+          0.160175
+        ],
+        [
+          1772.25,
+          0.4172,
+          0.06445000000000001,
+          0.161675
+        ],
+        [
+          1777.25,
+          0.42560000000000003,
+          0.06545000000000001,
+          0.16317500000000001
+        ],
+        [
+          1782.25,
+          0.4321,
+          0.06645000000000001,
+          0.16467500000000002
+        ],
+        [
+          1787.25,
+          0.43799999999999994,
+          0.06745000000000001,
+          0.16617500000000002
+        ],
+        [
+          1792.25,
+          0.4429,
+          0.06845000000000001,
+          0.16767500000000002
+        ],
+        [
+          1797.25,
+          0.4473,
+          0.06945000000000001,
+          0.16917500000000002
+        ],
+        [
+          1802.25,
+          0.4517,
+          0.07060810810810811,
+          0.17060810810810811
+        ],
+        [
+          1807.25,
+          0.4571,
+          0.07195945945945946,
+          0.17195945945945948
+        ],
+        [
+          1812.25,
+          0.4617,
+          0.07331081081081081,
+          0.17331081081081082
+        ],
+        [
+          1817.25,
+          0.4661,
+          0.07466216216216216,
+          0.17466216216216215
+        ],
+        [
+          1822.25,
+          0.4714,
+          0.07601351351351351,
+          0.17601351351351352
+        ],
+        [
+          1827.25,
+          0.47659999999999997,
+          0.07736486486486487,
+          0.17736486486486486
+        ],
+        [
+          1832.25,
+          0.4808,
+          0.07871621621621622,
+          0.17871621621621622
+        ]
+      ],
+      "summary": "above 1342-1832; at most 169 % above the band (1832)",
+      "display_value": "48.1 %"
+    },
+    {
+      "id": "world_output",
+      "title": "World output, index",
+      "unit": "index, game start = 1",
+      "note": "Goods produced in every market at constant default prices (no gold amounts), the first save = 1. History: Maddison's world GDP on 1340 (about 230 bn 1990 $: Biraben's 443 M people at a per-head level between Maddison's 1000 and 1500). Floor about population growth, ceiling Maddison x 1.3; the take-off after 1780 is north-west Europe's.",
+      "sources": [
+        "Maddison, The World Economy: Historical Statistics (OECD 2003) and Contours of the World Economy 1-2030 AD (2007): world GDP 1990 int. $ 248 / 331 / 371 / 694 / 1,111 bn in 1500 / 1600 / 1700 / 1820 / 1870",
+        "Maddison Project Database 2020/2023 (Bolt & van Zanden)",
+        "Biraben (1979) and McEvedy & Jones (1978) for the 1340 population behind the base year"
+      ],
+      "status": "above",
+      "value": 18.835952990117065,
+      "worst": 3.785417223865487,
+      "outside": [
+        [
+          1362.25,
+          1832.25,
+          "above"
+        ]
+      ],
+      "band": "1337: 0.90\u00d7-1.10\u00d7 \u00b7 1400: 0.65\u00d7-1.05\u00d7 \u00b7 1500: 0.90\u00d7-1.40\u00d7 \u00b7 1600: 1.15\u00d7-1.90\u00d7 \u00b7 1700: 1.30\u00d7-2.10\u00d7 \u00b7 1800: 2.00\u00d7-3.60\u00d7 \u00b7 1837: 2.40\u00d7-4.60\u00d7",
+      "last_year": 1832.25,
+      "band_now": [
+        2.3486486486486484,
+        4.471621621621622
+      ],
+      "track": [
+        [
+          1342.25,
+          1.0,
+          0.8791666666666667,
+          1.0958333333333334
+        ],
+        [
+          1347.25,
+          1.0543487117998827,
+          0.8593253968253969,
+          1.0918650793650795
+        ],
+        [
+          1352.25,
+          1.0148013746570403,
+          0.839484126984127,
+          1.0878968253968255
+        ],
+        [
+          1357.25,
+          1.0701253048025978,
+          0.8196428571428571,
+          1.0839285714285716
+        ],
+        [
+          1362.25,
+          1.1053416927190243,
+          0.7998015873015873,
+          1.0799603174603176
+        ],
+        [
+          1367.25,
+          1.1599727931546926,
+          0.7799603174603175,
+          1.0759920634920637
+        ],
+        [
+          1372.25,
+          1.1998318138773696,
+          0.7601190476190476,
+          1.0720238095238095
+        ],
+        [
+          1377.25,
+          1.2638343480463359,
+          0.7402777777777778,
+          1.0680555555555555
+        ],
+        [
+          1382.25,
+          1.3394219481941105,
+          0.7204365079365079,
+          1.0640873015873016
+        ],
+        [
+          1387.25,
+          1.4066378082308348,
+          0.700595238095238,
+          1.0601190476190476
+        ],
+        [
+          1392.25,
+          1.4767533923843064,
+          0.6807539682539683,
+          1.0561507936507937
+        ],
+        [
+          1397.25,
+          1.5214790662770676,
+          0.6609126984126984,
+          1.0521825396825397
+        ],
+        [
+          1402.25,
+          1.5878544595858335,
+          0.655625,
+          1.0578750000000001
+        ],
+        [
+          1407.25,
+          1.678906929394983,
+          0.668125,
+          1.075375
+        ],
+        [
+          1412.25,
+          1.7662075352142548,
+          0.680625,
+          1.092875
+        ],
+        [
+          1417.25,
+          1.8643930117331786,
+          0.693125,
+          1.1103750000000001
+        ],
+        [
+          1422.25,
+          1.9310784809904908,
+          0.7056250000000001,
+          1.127875
+        ],
+        [
+          1427.25,
+          2.0542496024168595,
+          0.718125,
+          1.145375
+        ],
+        [
+          1432.25,
+          2.1420442275539098,
+          0.7306250000000001,
+          1.162875
+        ],
+        [
+          1437.25,
+          2.193012286261306,
+          0.743125,
+          1.180375
+        ],
+        [
+          1442.25,
+          2.3454457686342662,
+          0.755625,
+          1.197875
+        ],
+        [
+          1447.25,
+          2.466221879972966,
+          0.7681250000000001,
+          1.2153749999999999
+        ],
+        [
+          1452.25,
+          2.5287105782716846,
+          0.780625,
+          1.232875
+        ],
+        [
+          1457.25,
+          2.619672176497084,
+          0.7931250000000001,
+          1.250375
+        ],
+        [
+          1462.25,
+          2.7605412109859704,
+          0.805625,
+          1.267875
+        ],
+        [
+          1467.25,
+          2.820231551297738,
+          0.818125,
+          1.285375
+        ],
+        [
+          1472.25,
+          3.004775095177933,
+          0.8306250000000001,
+          1.302875
+        ],
+        [
+          1477.25,
+          3.1567716305532354,
+          0.843125,
+          1.3203749999999999
+        ],
+        [
+          1482.25,
+          3.226068307779918,
+          0.8556250000000001,
+          1.337875
+        ],
+        [
+          1487.25,
+          3.3402789544656817,
+          0.868125,
+          1.355375
+        ],
+        [
+          1492.25,
+          3.4847998823080277,
+          0.880625,
+          1.3728749999999998
+        ],
+        [
+          1497.25,
+          3.6945441390237987,
+          0.8931250000000001,
+          1.390375
+        ],
+        [
+          1502.25,
+          3.836602426598741,
+          0.905625,
+          1.41125
+        ],
+        [
+          1507.25,
+          3.926125978658535,
+          0.918125,
+          1.4362499999999998
+        ],
+        [
+          1512.25,
+          4.00795160312825,
+          0.930625,
+          1.46125
+        ],
+        [
+          1517.25,
+          4.071705279061268,
+          0.943125,
+          1.4862499999999998
+        ],
+        [
+          1522.25,
+          4.172513014139545,
+          0.955625,
+          1.51125
+        ],
+        [
+          1527.25,
+          4.394459181886859,
+          0.968125,
+          1.53625
+        ],
+        [
+          1532.25,
+          4.561128667226272,
+          0.980625,
+          1.5612499999999998
+        ],
+        [
+          1537.25,
+          4.705655406376917,
+          0.993125,
+          1.58625
+        ],
+        [
+          1542.25,
+          4.795740109284981,
+          1.005625,
+          1.6112499999999998
+        ],
+        [
+          1547.25,
+          4.9682379976619435,
+          1.018125,
+          1.63625
+        ],
+        [
+          1552.25,
+          5.094777603078867,
+          1.030625,
+          1.66125
+        ],
+        [
+          1557.25,
+          5.173008008676289,
+          1.0431249999999999,
+          1.6862499999999998
+        ],
+        [
+          1562.25,
+          5.383587285508433,
+          1.055625,
+          1.71125
+        ],
+        [
+          1567.25,
+          5.636326529078763,
+          1.068125,
+          1.7362499999999998
+        ],
+        [
+          1572.25,
+          5.804971237184328,
+          1.080625,
+          1.76125
+        ],
+        [
+          1577.25,
+          5.822564056989669,
+          1.093125,
+          1.78625
+        ],
+        [
+          1582.25,
+          5.9694630857737545,
+          1.1056249999999999,
+          1.8112499999999998
+        ],
+        [
+          1587.25,
+          6.194112956490095,
+          1.118125,
+          1.83625
+        ],
+        [
+          1592.25,
+          6.428042814656974,
+          1.130625,
+          1.8612499999999998
+        ],
+        [
+          1597.25,
+          6.563289077866368,
+          1.143125,
+          1.88625
+        ],
+        [
+          1602.25,
+          6.670062585455332,
+          1.1533749999999998,
+          1.9044999999999999
+        ],
+        [
+          1607.25,
+          6.834627304152028,
+          1.1608749999999999,
+          1.9144999999999999
+        ],
+        [
+          1612.25,
+          6.815010438363529,
+          1.168375,
+          1.9244999999999999
+        ],
+        [
+          1617.25,
+          7.093413351702314,
+          1.175875,
+          1.9344999999999999
+        ],
+        [
+          1622.25,
+          7.275682919111664,
+          1.1833749999999998,
+          1.9445
+        ],
+        [
+          1627.25,
+          7.518851429098532,
+          1.190875,
+          1.9545
+        ],
+        [
+          1632.25,
+          7.521899133042862,
+          1.198375,
+          1.9645
+        ],
+        [
+          1637.25,
+          7.632142108717932,
+          1.205875,
+          1.9745
+        ],
+        [
+          1642.25,
+          7.6483431274377045,
+          1.2133749999999999,
+          1.9845
+        ],
+        [
+          1647.25,
+          7.819169371888895,
+          1.220875,
+          1.9945
+        ],
+        [
+          1652.25,
+          8.123037571557978,
+          1.228375,
+          2.0045
+        ],
+        [
+          1657.25,
+          8.19213554448734,
+          1.235875,
+          2.0145
+        ],
+        [
+          1662.25,
+          8.362528513734546,
+          1.243375,
+          2.0245
+        ],
+        [
+          1667.25,
+          8.421905907989862,
+          1.250875,
+          2.0345
+        ],
+        [
+          1672.25,
+          8.764252440935522,
+          1.258375,
+          2.0445
+        ],
+        [
+          1677.25,
+          8.935313526374237,
+          1.265875,
+          2.0545
+        ],
+        [
+          1682.25,
+          9.22945566623476,
+          1.273375,
+          2.0645000000000002
+        ],
+        [
+          1687.25,
+          9.562816565834833,
+          1.280875,
+          2.0745
+        ],
+        [
+          1692.25,
+          9.74849203904656,
+          1.288375,
+          2.0845000000000002
+        ],
+        [
+          1697.25,
+          9.872868095322445,
+          1.295875,
+          2.0945
+        ],
+        [
+          1702.25,
+          10.16053961549153,
+          1.31575,
+          2.13375
+        ],
+        [
+          1707.25,
+          10.569790293212895,
+          1.3507500000000001,
+          2.20875
+        ],
+        [
+          1712.25,
+          10.776604216926916,
+          1.38575,
+          2.28375
+        ],
+        [
+          1717.25,
+          11.225538263535867,
+          1.42075,
+          2.35875
+        ],
+        [
+          1722.25,
+          11.535461905954795,
+          1.45575,
+          2.43375
+        ],
+        [
+          1727.25,
+          11.095528469041225,
+          1.49075,
+          2.50875
+        ],
+        [
+          1732.25,
+          11.445666697191673,
+          1.52575,
+          2.58375
+        ],
+        [
+          1737.25,
+          12.093998239233931,
+          1.56075,
+          2.65875
+        ],
+        [
+          1742.25,
+          12.364132689816142,
+          1.59575,
+          2.73375
+        ],
+        [
+          1747.25,
+          12.851810477473276,
+          1.63075,
+          2.80875
+        ],
+        [
+          1752.25,
+          12.912520658033099,
+          1.66575,
+          2.88375
+        ],
+        [
+          1757.25,
+          12.871451539625106,
+          1.70075,
+          2.95875
+        ],
+        [
+          1762.25,
+          13.425033003605883,
+          1.7357500000000001,
+          3.0337500000000004
+        ],
+        [
+          1767.25,
+          13.908742783665948,
+          1.77075,
+          3.10875
+        ],
+        [
+          1772.25,
+          14.391170729182281,
+          1.8057500000000002,
+          3.18375
+        ],
+        [
+          1777.25,
+          14.834912334341691,
+          1.8407499999999999,
+          3.25875
+        ],
+        [
+          1782.25,
+          14.820224497789699,
+          1.87575,
+          3.33375
+        ],
+        [
+          1787.25,
+          15.314931568690776,
+          1.9107500000000002,
+          3.4087500000000004
+        ],
+        [
+          1792.25,
+          15.610836657763205,
+          1.9457499999999999,
+          3.48375
+        ],
+        [
+          1797.25,
+          16.094508540986034,
+          1.98075,
+          3.55875
+        ],
+        [
+          1802.25,
+          16.420145323399197,
+          2.0243243243243243,
+          3.660810810810811
+        ],
+        [
+          1807.25,
+          16.789213664519416,
+          2.0783783783783782,
+          3.795945945945946
+        ],
+        [
+          1812.25,
+          17.364239852712526,
+          2.1324324324324326,
+          3.9310810810810812
+        ],
+        [
+          1817.25,
+          17.50571908961118,
+          2.1864864864864866,
+          4.066216216216216
+        ],
+        [
+          1822.25,
+          18.129818112130387,
+          2.2405405405405405,
+          4.201351351351351
+        ],
+        [
+          1827.25,
+          18.608363632225007,
+          2.2945945945945945,
+          4.3364864864864865
+        ],
+        [
+          1832.25,
+          18.835952990117065,
+          2.3486486486486484,
+          4.471621621621622
+        ]
+      ],
+      "summary": "above 1362-1832; at most 379 % above the band (1707)",
+      "display_value": "18.84\u00d7"
+    },
+    {
+      "id": "world_output_per_head",
+      "title": "World output per head, index",
+      "unit": "index, game start = 1",
+      "note": "The same output over the people, the first save = 1. History: Maddison's world GDP per head (about 530 1990 $ in 1340 between his 453 in 1000 and 566 in 1500). Floor stagnation (0.9), ceiling Maddison x 1.3; per head rose after the plague in Europe.",
+      "sources": [
+        "Maddison (2003, 2007): world GDP per head 1990 int. $ 453 / 566 / 596 / 615 / 667 / 870 in 1000 / 1500 / 1600 / 1700 / 1820 / 1870",
+        "Maddison Project Database 2020/2023 (Bolt & van Zanden)",
+        "Broadberry, Campbell et al. (2015) for the rise of English GDP per head after the Black Death"
+      ],
+      "status": "above",
+      "value": 5.9599283760961335,
+      "worst": 3.1279989858832216,
+      "outside": [
+        [
+          1352.25,
+          1832.25,
+          "above"
+        ]
+      ],
+      "band": "1337: 0.90\u00d7-1.10\u00d7 \u00b7 1400: 0.90\u00d7-1.35\u00d7 \u00b7 1500: 0.90\u00d7-1.40\u00d7 \u00b7 1600: 0.90\u00d7-1.45\u00d7 \u00b7 1700: 0.90\u00d7-1.50\u00d7 \u00b7 1800: 0.95\u00d7-1.65\u00d7 \u00b7 1837: 1.00\u00d7-1.80\u00d7",
+      "last_year": 1832.25,
+      "band_now": [
+        0.9935810810810811,
+        1.7807432432432433
+      ],
+      "track": [
+        [
+          1342.25,
+          1.0,
+          0.9,
+          1.1208333333333333
+        ],
+        [
+          1347.25,
+          1.0554248649854392,
+          0.9,
+          1.1406746031746033
+        ],
+        [
+          1352.25,
+          1.2025790202407822,
+          0.9,
+          1.1605158730158731
+        ],
+        [
+          1357.25,
+          1.2787171520536016,
+          0.9,
+          1.1803571428571429
+        ],
+        [
+          1362.25,
+          1.3187227299144662,
+          0.9,
+          1.2001984126984129
+        ],
+        [
+          1367.25,
+          1.3698745036867463,
+          0.9,
+          1.2200396825396826
+        ],
+        [
+          1372.25,
+          1.4110502152978115,
+          0.9,
+          1.2398809523809524
+        ],
+        [
+          1377.25,
+          1.4747117013818447,
+          0.9,
+          1.2597222222222224
+        ],
+        [
+          1382.25,
+          1.541484720690788,
+          0.9,
+          1.2795634920634922
+        ],
+        [
+          1387.25,
+          1.6085287571477336,
+          0.9,
+          1.299404761904762
+        ],
+        [
+          1392.25,
+          1.6707096765787066,
+          0.9,
+          1.3192460317460317
+        ],
+        [
+          1397.25,
+          1.7128175243535224,
+          0.9,
+          1.3390873015873017
+        ],
+        [
+          1402.25,
+          1.800652952534928,
+          0.9,
+          1.3511250000000001
+        ],
+        [
+          1407.25,
+          1.8871739104251073,
+          0.9,
+          1.353625
+        ],
+        [
+          1412.25,
+          1.952953519227901,
+          0.9,
+          1.356125
+        ],
+        [
+          1417.25,
+          2.036206169294106,
+          0.9,
+          1.358625
+        ],
+        [
+          1422.25,
+          2.131263081956999,
+          0.9,
+          1.3611250000000001
+        ],
+        [
+          1427.25,
+          2.2329748846425366,
+          0.9,
+          1.363625
+        ],
+        [
+          1432.25,
+          2.294493008139367,
+          0.9,
+          1.366125
+        ],
+        [
+          1437.25,
+          2.3238410189568164,
+          0.9,
+          1.368625
+        ],
+        [
+          1442.25,
+          2.446681786409709,
+          0.9,
+          1.371125
+        ],
+        [
+          1447.25,
+          2.5225372832115314,
+          0.9,
+          1.373625
+        ],
+        [
+          1452.25,
+          2.5790301210479916,
+          0.9,
+          1.376125
+        ],
+        [
+          1457.25,
+          2.623949012334535,
+          0.9,
+          1.378625
+        ],
+        [
+          1462.25,
+          2.713521285310328,
+          0.9,
+          1.381125
+        ],
+        [
+          1467.25,
+          2.7372136274796333,
+          0.9,
+          1.3836249999999999
+        ],
+        [
+          1472.25,
+          2.853722260242353,
+          0.9,
+          1.386125
+        ],
+        [
+          1477.25,
+          2.936543082073503,
+          0.9,
+          1.388625
+        ],
+        [
+          1482.25,
+          2.950872332267672,
+          0.9,
+          1.391125
+        ],
+        [
+          1487.25,
+          3.0108574977091456,
+          0.9,
+          1.393625
+        ],
+        [
+          1492.25,
+          3.090828274282041,
+          0.9,
+          1.3961249999999998
+        ],
+        [
+          1497.25,
+          3.213334548556651,
+          0.9,
+          1.398625
+        ],
+        [
+          1502.25,
+          3.2740753161238425,
+          0.9,
+          1.401125
+        ],
+        [
+          1507.25,
+          3.3134828391160935,
+          0.9,
+          1.403625
+        ],
+        [
+          1512.25,
+          3.4433921873125937,
+          0.9,
+          1.4061249999999998
+        ],
+        [
+          1517.25,
+          3.5859794244973275,
+          0.9,
+          1.408625
+        ],
+        [
+          1522.25,
+          3.6511803656774777,
+          0.9,
+          1.411125
+        ],
+        [
+          1527.25,
+          3.764455028858235,
+          0.9,
+          1.413625
+        ],
+        [
+          1532.25,
+          3.8520741363475013,
+          0.9,
+          1.4161249999999999
+        ],
+        [
+          1537.25,
+          3.946834768877131,
+          0.9,
+          1.418625
+        ],
+        [
+          1542.25,
+          4.1384910449783385,
+          0.9,
+          1.421125
+        ],
+        [
+          1547.25,
+          4.232482373756557,
+          0.9,
+          1.423625
+        ],
+        [
+          1552.25,
+          4.282440385194047,
+          0.9,
+          1.4261249999999999
+        ],
+        [
+          1557.25,
+          4.290458211074315,
+          0.9,
+          1.428625
+        ],
+        [
+          1562.25,
+          4.409081646059031,
+          0.9,
+          1.431125
+        ],
+        [
+          1567.25,
+          4.563129287842602,
+          0.9,
+          1.433625
+        ],
+        [
+          1572.25,
+          4.668522356799038,
+          0.9,
+          1.4361249999999999
+        ],
+        [
+          1577.25,
+          4.619130356446492,
+          0.9,
+          1.438625
+        ],
+        [
+          1582.25,
+          4.653124220022554,
+          0.9,
+          1.441125
+        ],
+        [
+          1587.25,
+          4.771227120818923,
+          0.9,
+          1.443625
+        ],
+        [
+          1592.25,
+          4.835619581995869,
+          0.9,
+          1.4461249999999999
+        ],
+        [
+          1597.25,
+          4.90743775285273,
+          0.9,
+          1.448625
+        ],
+        [
+          1602.25,
+          4.908513500737705,
+          0.9,
+          1.451125
+        ],
+        [
+          1607.25,
+          4.935689985710516,
+          0.9,
+          1.453625
+        ],
+        [
+          1612.25,
+          4.896607401461277,
+          0.9,
+          1.456125
+        ],
+        [
+          1617.25,
+          5.019871195472924,
+          0.9,
+          1.458625
+        ],
+        [
+          1622.25,
+          5.054351801633896,
+          0.9,
+          1.461125
+        ],
+        [
+          1627.25,
+          5.159887456760467,
+          0.9,
+          1.463625
+        ],
+        [
+          1632.25,
+          5.134654302289077,
+          0.9,
+          1.466125
+        ],
+        [
+          1637.25,
+          5.101026439538849,
+          0.9,
+          1.468625
+        ],
+        [
+          1642.25,
+          5.1472737590184385,
+          0.9,
+          1.471125
+        ],
+        [
+          1647.25,
+          5.154009448790639,
+          0.9,
+          1.473625
+        ],
+        [
+          1652.25,
+          5.248460217807887,
+          0.9,
+          1.476125
+        ],
+        [
+          1657.25,
+          5.1934532269010445,
+          0.9,
+          1.478625
+        ],
+        [
+          1662.25,
+          5.19749574530697,
+          0.9,
+          1.481125
+        ],
+        [
+          1667.25,
+          5.152123377654614,
+          0.9,
+          1.483625
+        ],
+        [
+          1672.25,
+          5.248098870161414,
+          0.9,
+          1.486125
+        ],
+        [
+          1677.25,
+          5.249285748175487,
+          0.9,
+          1.488625
+        ],
+        [
+          1682.25,
+          5.399535966831028,
+          0.9,
+          1.491125
+        ],
+        [
+          1687.25,
+          5.464960210549185,
+          0.9,
+          1.493625
+        ],
+        [
+          1692.25,
+          5.485346595061033,
+          0.9,
+          1.496125
+        ],
+        [
+          1697.25,
+          5.457445791953069,
+          0.9,
+          1.498625
+        ],
+        [
+          1702.25,
+          5.498102722421454,
+          0.9011250000000001,
+          1.503375
+        ],
+        [
+          1707.25,
+          5.61586738529915,
+          0.903625,
+          1.510875
+        ],
+        [
+          1712.25,
+          5.666035865126258,
+          0.9061250000000001,
+          1.518375
+        ],
+        [
+          1717.25,
+          5.747111302233154,
+          0.908625,
+          1.525875
+        ],
+        [
+          1722.25,
+          5.819681000536714,
+          0.911125,
+          1.533375
+        ],
+        [
+          1727.25,
+          6.1745027991093435,
+          0.913625,
+          1.540875
+        ],
+        [
+          1732.25,
+          6.2350684277204955,
+          0.916125,
+          1.548375
+        ],
+        [
+          1737.25,
+          6.422650422161057,
+          0.918625,
+          1.555875
+        ],
+        [
+          1742.25,
+          6.414747618033457,
+          0.921125,
+          1.563375
+        ],
+        [
+          1747.25,
+          6.433856889551466,
+          0.923625,
+          1.570875
+        ],
+        [
+          1752.25,
+          6.314870031281071,
+          0.926125,
+          1.5783749999999999
+        ],
+        [
+          1757.25,
+          6.120785889990047,
+          0.928625,
+          1.585875
+        ],
+        [
+          1762.25,
+          6.167109356950807,
+          0.931125,
+          1.593375
+        ],
+        [
+          1767.25,
+          6.172694268219429,
+          0.9336249999999999,
+          1.6008749999999998
+        ],
+        [
+          1772.25,
+          6.23094803319933,
+          0.936125,
+          1.6083749999999999
+        ],
+        [
+          1777.25,
+          6.205439956997754,
+          0.9386249999999999,
+          1.615875
+        ],
+        [
+          1782.25,
+          6.118745914234844,
+          0.941125,
+          1.623375
+        ],
+        [
+          1787.25,
+          6.137823498587159,
+          0.9436249999999999,
+          1.6308749999999999
+        ],
+        [
+          1792.25,
+          6.089506703409783,
+          0.946125,
+          1.638375
+        ],
+        [
+          1797.25,
+          6.094574322418439,
+          0.9486249999999999,
+          1.645875
+        ],
+        [
+          1802.25,
+          6.0773449032734135,
+          0.9530405405405405,
+          1.6591216216216216
+        ],
+        [
+          1807.25,
+          6.062481967286382,
+          0.9597972972972972,
+          1.6793918918918918
+        ],
+        [
+          1812.25,
+          6.086328026934207,
+          0.966554054054054,
+          1.6996621621621621
+        ],
+        [
+          1817.25,
+          6.018392229771112,
+          0.9733108108108108,
+          1.7199324324324323
+        ],
+        [
+          1822.25,
+          6.041242423013559,
+          0.9800675675675675,
+          1.7402027027027027
+        ],
+        [
+          1827.25,
+          6.029796943657682,
+          0.9868243243243243,
+          1.760472972972973
+        ],
+        [
+          1832.25,
+          5.9599283760961335,
+          0.9935810810810811,
+          1.7807432432432433
+        ]
+      ],
+      "summary": "above 1352-1832; at most 313 % above the band (1737)",
+      "display_value": "5.96\u00d7"
+    },
+    {
+      "id": "recovery_western_europe",
+      "title": "Western Europe back at its pre-plague population",
+      "unit": "year",
+      "note": "100 to 200 years after 1347; France and Italy regained their 1340 level in the 16th century, England took longer (about 1600-1650).",
+      "sources": [
+        "Livi Bacci, The Population of Europe (2000)",
+        "Herlihy, The Black Death and the Transformation of the West (1997)",
+        "Broadberry, Campbell et al., British Economic Growth 1270-1870 (2015) (England's 1348 level again only in the 17th century)"
+      ],
+      "status": "inside",
+      "value": 1452.25,
+      "worst": null,
+      "outside": [],
+      "band": "1450-1550",
+      "band_now": [
+        1450.0,
+        1550.0
+      ],
+      "summary": "1452, inside",
+      "display_value": "1452"
+    },
+    {
+      "id": "recovery_europe",
+      "title": "Europe back at its pre-plague population",
+      "unit": "year",
+      "note": "Europe as a whole: back at its 1340 level around 1500 in the standard series (McEvedy & Jones, Biraben).",
+      "sources": [
+        "McEvedy & Jones, Atlas of World Population History (1978)",
+        "Livi Bacci, The Population of Europe (2000)"
+      ],
+      "status": "below",
+      "value": 1427.25,
+      "worst": -0.015689655172413792,
+      "outside": [],
+      "band": "1450-1550",
+      "band_now": [
+        1450.0,
+        1550.0
+      ],
+      "summary": "23 years before the band",
+      "display_value": "1427"
+    },
+    {
+      "id": "plague_depth_europe",
+      "title": "Black Death: share of Europe's people lost",
+      "unit": "share",
+      "note": "From the last save before 1348 to the lowest save until 1362 (the first two waves).",
+      "sources": [
+        "Benedictow, The Black Death 1346-1353: The Complete History (2004) (about 50-60 %, the high end)",
+        "Herlihy (1997); Livi Bacci (2000); Gottfried, The Black Death (1983) (about a third)"
+      ],
+      "status": "below",
+      "value": 0.2803759644094953,
+      "worst": -0.06541345196834895,
+      "outside": [],
+      "band": "30.0 %-50.0 %",
+      "band_now": [
+        0.3,
+        0.5
+      ],
+      "summary": "28.0 %, 2.0 % below the band",
+      "display_value": "28.0 %"
+    },
+    {
+      "id": "plague_depth_world",
+      "title": "Black Death: share of the world's people lost",
+      "unit": "share",
+      "note": "World-wide the plague hit Europe, the Middle East and North Africa; East Asia's 14th-century losses are disputed. Same window as for Europe.",
+      "sources": [
+        "Biraben (1979): world 443 M in 1340, 374 M in 1400 (-16 % over 60 years, the recovery between the waves included)",
+        "McEvedy & Jones (1978): world 360 M in 1300, 350 M in 1400"
+      ],
+      "status": "inside",
+      "value": 0.16227168836452377,
+      "worst": null,
+      "outside": [],
+      "band": "10.0 %-30.0 %",
+      "band_now": [
+        0.1,
+        0.3
+      ],
+      "summary": "16.2 %, inside",
+      "display_value": "16.2 %"
+    },
+    {
+      "id": "black_death_deaths_world",
+      "title": "Black Death: plague deaths, share of the world's people",
+      "unit": "share",
+      "note": "Plague deaths of the first two waves (saves 1347-1362) over the world's people before them. Estimates of the pandemic's deaths run from about 75 to 200 M of roughly 440 M people.",
+      "sources": [
+        "Benedictow, The Black Death 1346-1353: The Complete History (2004)",
+        "Biraben, Les hommes et la peste en France et dans les pays europeens et mediterraneens (1975)",
+        "Aberth, The Black Death: The Great Mortality of 1348-1350 (2005) (75-200 M, the usual range)"
+      ],
+      "status": "inside",
+      "value": 0.16158139830838428,
+      "worst": null,
+      "outside": [],
+      "band": "15.0 %-40.0 %",
+      "band_now": [
+        0.15,
+        0.4
+      ],
+      "summary": "16.2 %, inside",
+      "display_value": "16.2 %"
+    },
+    {
+      "id": "black_death_deaths_europe",
+      "title": "Black Death: plague deaths, share of Europe's people",
+      "unit": "share",
+      "note": "Deaths, not the net loss (births between the waves are not netted out), so a little above the population loss benchmark.",
+      "sources": [
+        "Benedictow, The Black Death 1346-1353: The Complete History (2004) (about 50-60 %)",
+        "Herlihy (1997); Livi Bacci, The Population of Europe (2000) (about a third to a half)"
+      ],
+      "status": "inside",
+      "value": 0.3264358757026317,
+      "worst": null,
+      "outside": [],
+      "band": "30.0 %-60.0 %",
+      "band_now": [
+        0.3,
+        0.6
+      ],
+      "summary": "32.6 %, inside",
+      "display_value": "32.6 %"
+    },
+    {
+      "id": "plague_europe_after_1722",
+      "title": "Plague deaths in Europe after 1722",
+      "unit": "million people",
+      "note": "Plague left western Europe after Marseille (1720-1722); what followed were the Balkan and Hungarian outbreaks of 1738-1743, Moscow 1771 and the Balkans 1813-1815, well under a million together. Generous band.",
+      "sources": [
+        "Alexander, Bubonic Plague in Early Modern Russia (1980) (Moscow 1770-1772)",
+        "Panzac, La peste dans l'Empire ottoman 1700-1850 (1985)",
+        "Biraben (1975) (the last western outbreaks)"
+      ],
+      "status": "above",
+      "value": 41.273211722490935,
+      "worst": 19.636605861245467,
+      "outside": [],
+      "band": "0.0 M-2.0 M",
+      "band_now": [
+        0.0,
+        2.0
+      ],
+      "summary": "41.3 M, 39.3 M above the band",
+      "display_value": "41.3 M"
+    },
+    {
+      "id": "americas_disease_1450_1650",
+      "title": "Americas: disease deaths 1450-1650, share of the people of 1450",
+      "unit": "share",
+      "note": "The Old World's diseases took most of the Americas' people from the 1520s to about 1650 (from some 40-60 M to about 10 M); against the game's own 1450 population.",
+      "sources": [
+        "Denevan, The Native Population of the Americas in 1492 (1992)",
+        "Cook, Born to Die: Disease and New World Conquest 1492-1650 (1998)",
+        "Koch et al., Earth system impacts of the European arrival and Great Dying in the Americas after 1492, Quaternary Science Reviews 207 (2019)"
+      ],
+      "status": "inside",
+      "value": 0.5554805616960192,
+      "worst": null,
+      "outside": [],
+      "band": "50.0 %-90.0 %",
+      "band_now": [
+        0.5,
+        0.9
+      ],
+      "summary": "55.5 %, inside",
+      "display_value": "55.5 %"
+    }
+  ],
+  "moved_sections": {
+    "jobs": "budget.html",
+    "buildings": "budget.html",
+    "countries": "budget.html",
+    "population": "knowledge.html",
+    "institutions": "knowledge.html",
+    "trade": "goods.html",
+    "prices": "goods.html",
+    "towns": "goods.html"
+  },
+  "maps_page": true,
+  "published_at": "2026-12-03T16:04:01.115421"
+}
